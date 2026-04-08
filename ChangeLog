@@ -1,0 +1,149 @@
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.14 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.13 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+	* All files: Restore CVS keyword expansions.
+	* sml-mode.texi: Update for texinfo 5.x.
+
+2005-07-27  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.12 released.
+
+2003-12-09  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.11 released.
+
+2003-12-08  Ville Skyttä  <scop@xemacs.org>
+
+	* sml-mode.el (sml-mode): Make autoload hack autoload-only,
+	add interactive flag.
+
+2003-10-31  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.10 released.
+
+2003-03-09  Ben Wing  <ben@xemacs.org>
+
+	* Makefile:
+	Delete explicit compile:: and binkit: rules.
+	Don't add custom-load.elc to the list of generated elc's.
+	Use STANDARD_DOCS instead of explicitly giving the targets
+	and dependencies.
+
+2003-03-02  Norbert Koch  <nk@viteno.net>
+
+	* Makefile (VERSION): XEmacs package 0.09 released.
+
+	* Makefile (VERSION): XEmacs package 0.08 released.
+
+2003-01-26  Ville Skyttä  <scop@xemacs.org>
+
+	* sml-proc.el (sml-compile): Pass second arg to
+	`local-variable-p', thanks to
+	Peter Møller Neergaard <turtle@achilles.linearity.org>.
+
+2003-01-18  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.07 released.
+
+2003-01-15  Ville Skyttä  <scop@xemacs.org>
+
+	* sml-mode.texi: Sync with upstream.
+
+2003-01-13  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.06 released.
+
+2003-01-06  Ville Skyttä  <scop@xemacs.org>
+
+	* sml-mode.el: Make auto-mode-alist modifications autoload-only.
+
+2002-11-29  Ben Wing  <ben@xemacs.org>
+
+	* .cvsignore: Remove files now handled automatically by CVS.
+	* Makefile: Use `compile' instead of hard-coded `all'.
+
+2002-11-01  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.05 released.
+
+2002-10-29  Ville Skyttä  <scop@xemacs.org>
+
+	* sml-compat.el (make-temp-file):
+	No need to conditionalize `write-region' on (X)Emacs flavour,
+	just remove the 7th arg.
+
+2002-10-29  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.04 released.
+
+2002-10-28  Ville Skyttä  <scop@xemacs.org>
+
+	* sml-mode.el (sml-electric-pipe):
+	Avoid error when electrifying at end of buffer.
+	(sml-find-matching-starter):
+	Fix boundary error at beginning of buffer.
+
+	* sml-defs.el (sml-mode-menu):
+	Use indent-region, not sml-indent-region (nonexistent).
+
+	* sml-compat.el (make-temp-file):
+	7th arg to `write-region' isn't applicable for XEmacs here.
+
+	Thanks to Sergei Vorobyov for pointing these out.
+
+2002-10-15  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (srckit): Remove.
+
+2002-10-14  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (MANUAL): Removed (unused).
+
+2002-08-12  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 0.03 released.
+
+2002-08-07  Ville Skyttä  <scop@xemacs.org>
+
+	* Package moved to official location in xemacs-packages.
+
+2002-08-02  Ville Skyttä  <scop@xemacs.org>
+
+	* Unsupported XEmacs package version 0.02 released.
+
+2002-08-01  Ville Skyttä  <scop@xemacs.org>
+
+	* Updated by grabbing the current author version from CVS:
+	cvs -d :pserver:guest@flint.cs.yale.edu:/guest co sml-mode
+
+	* sml-mode.el: Add autoload hacks to make them work out of the
+	box with derived modes.
+
+	* Makefile (VERSION): Bump to 0.02.
+
+2002-06-20  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile: Include XEmacs.rules the official way.
+	* Makefile (STAGING): Removed.
+
+2002-06-17  Ville Skyttä  <scop@xemacs.org>
+
+	* package-info.in (distribution): Change to unsupported.
+
+2002-06-14  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (CATEGORY): Change to unsupported.
+
+2002-06-09  Ville Skyttä  <scop@xemacs.org>
+
+	* First cut at making an XEmacs package.
+
